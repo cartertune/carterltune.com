@@ -17,7 +17,6 @@ export default function Home() {
           <a href="https://diorama.carterltune.com">See Diorama →</a>
         </p>
         <p className="links">
-          <a href="mailto:cartertune@gmail.com">Email</a>
           <a
             href="https://github.com/cartertune"
             target="_blank"
