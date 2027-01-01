@@ -1,18 +1,26 @@
 import type { Metadata } from "next";
-import { Archivo } from "next/font/google";
+import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const archivo = Archivo({
+const hankenGrotesk = Hanken_Grotesk({
   display: "swap",
-  weight: 'variable',
   subsets: ["latin"],
-  variable: "--font-archivo",
+  variable: "--font-hanken-grotesk",
 });
 
-
+const description =
+  "I build AI products end to end, from the model calls to the interface.";
 
 export const metadata: Metadata = {
-  title: "Carter Tune | Product Engineer",
+  title: "Carter Tune",
+  description,
+  icons: {
+    icon: [],
+  },
+  openGraph: {
+    title: "Carter Tune",
+    description,
+  },
 };
 
 export default function RootLayout({
@@ -22,7 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`antialiased bg-stone-200 text-stone-900 ${archivo.variable} font-sans`}>{children}</body>
+      <body className={hankenGrotesk.variable}>{children}</body>
     </html>
   );
 }
