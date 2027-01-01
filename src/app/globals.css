@@ -1,16 +1,65 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-.section {
-  @apply py-24 md:py-32 lg:py-40;
+:root {
+  color-scheme: light;
 }
 
-.line {
-  @apply overflow-hidden;
-  line-height: 1.1;
+* {
+  box-sizing: border-box;
 }
 
-.word {
-  @apply translate-y-full;
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #ffffff;
+}
+
+body {
+  font-family: var(--font-hanken-grotesk), sans-serif;
+}
+
+.page {
+  padding: 24px;
+}
+
+.placeholder {
+  max-width: 34ch;
+  font-size: 20px;
+  text-align: left;
+}
+
+.placeholder h1 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #080808;
+}
+
+.placeholder p {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #363636;
+}
+
+.placeholder p:last-child {
+  margin-bottom: 0;
+}
+
+.placeholder a {
+  color: #1c3fd7;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.placeholder a:hover {
+  text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 12vh 0 0 8vw;
+  }
 }
