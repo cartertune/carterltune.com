@@ -58,6 +58,18 @@ body {
   text-decoration: none;
 }
 
+.placeholder .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.placeholder .links a {
+  color: #363636;
+  font-size: 20px;
+  font-weight: 400;
+}
+
 @media (min-width: 768px) {
   .page {
     padding: 12vh 0 0 8vw;
